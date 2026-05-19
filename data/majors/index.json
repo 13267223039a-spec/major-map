@@ -1,0 +1,40 @@
+﻿{
+  "productName": "专业能力地图资料库",
+  "majors": [
+    {
+      "id": "logistics",
+      "file": "./data/majors/logistics.json",
+      "name": "现代物流管理"
+    },
+    {
+      "id": "marketing",
+      "file": "./data/majors/marketing.json",
+      "name": "市场营销"
+    },
+    {
+      "id": "cross_border_ecommerce",
+      "file": "./data/majors/cross_border_ecommerce.json",
+      "name": "跨境电子商务"
+    },
+    {
+      "id": "international_trade",
+      "file": "./data/majors/international_trade.json",
+      "name": "国际经济与贸易"
+    },
+    {
+      "id": "ecommerce",
+      "file": "./data/majors/ecommerce.json",
+      "name": "电子商务"
+    },
+    {
+      "id": "bigdata_accounting",
+      "file": "./data/majors/bigdata_accounting.json",
+      "name": "大数据与会计"
+    },
+    {
+      "id": "bigdata_audit",
+      "file": "./data/majors/bigdata_audit.json",
+      "name": "大数据与审计"
+    }
+  ]
+}
